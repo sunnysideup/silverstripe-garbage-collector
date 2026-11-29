@@ -54,7 +54,7 @@ class ChangeSetCollectorTest extends SapphireTest
      * @throws ValidationException
      * @dataProvider collectionsProvider
      */
-    public function testGetCollections(string $id, string $modifyDate = null, array $expected = [], int $deletion_limit = null): void
+    public function testGetCollections(string $id, ?string $modifyDate = null, array $expected = [], ?int $deletion_limit = null): void
     {
         $model = $this->objFromFixture(Ship::class, $id);
         $this->createTestVersions($model);
