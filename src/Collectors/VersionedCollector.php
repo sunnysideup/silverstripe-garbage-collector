@@ -99,8 +99,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Returns array of SQL statements for deletion
-     *
-     * @return array
      */
     public function getCollections(): array
     {
@@ -143,8 +141,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Get list of valid base classes that we need to process
-     *
-     * @return array
      */
     protected function getBaseClasses(): array
     {
@@ -165,9 +161,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Determine which records have versions that can be deleted
-     *
-     * @param array $classes
-     * @return array
      */
     protected function getRecordsForDeletion(array $classes): array
     {
@@ -251,9 +244,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Determine which versions need to be deleted for specified records
-     *
-     * @param array $records
-     * @return array
      */
     protected function getVersionsForDeletion(array $records): array
     {
@@ -345,11 +335,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Execute deletion of specified versions for a record
-     *
-     * @param string $class
-     * @param int $recordId
-     * @param array $versions
-     * @return SQLExpression|null
      */
     protected function deleteVersionsQuery(string $class, int $recordId, array $versions): ?SQLExpression
     {
@@ -407,7 +392,6 @@ class VersionedCollector extends AbstractCollector
     /**
      * Get list of all tables that the specified class has
      *
-     * @param string $class
      * @return array[]
      */
     public function getTablesListForClass(string $class): array
@@ -433,9 +417,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Determine name of table from class
-     *
-     * @param string $class
-     * @return string
      */
     public function getTableNameForClass(string $class): string
     {
@@ -447,9 +428,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Determine the name of version table
-     *
-     * @param string $table
-     * @return string
      */
     public function getVersionTableName(string $table): string
     {
@@ -458,10 +436,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Process a list of results
-     *
-     * @param string $class
-     * @param Query $results
-     * @return array
      */
     private function processResults(string $class, Query $results): array
     {
@@ -489,10 +463,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Process a single result item.
-     *
-     * @param string $class
-     * @param array $result
-     * @return array
      */
     private function processResult(string $class, array $result): array
     {
@@ -507,9 +477,6 @@ class VersionedCollector extends AbstractCollector
 
     /**
      * Group versions by class so it's easier to process them later
-     *
-     * @param Query $results
-     * @return array
      */
     private function groupVersions(Query $results): array
     {

@@ -65,13 +65,6 @@ class FluentVersionedCollectorExtensionTest extends VersionedCollectorTest
     }
 
     /**
-     * @param string $id
-     * @param ?string $modifyDate
-     * @param array $expected
-     * @param ?int $deletion_limit
-     * @param ?int $keep_limit
-     * @param bool $keep_unpublished_drafts
-     * @param string $model_class
      * @throws ValidationException
      * @dataProvider collectionsProvider
      */

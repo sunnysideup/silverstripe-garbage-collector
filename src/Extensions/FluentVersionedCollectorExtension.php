@@ -13,9 +13,6 @@ class FluentVersionedCollectorExtension extends Extension
 {
     /**
      * Modify getRecordsQuery to join with Localised tables
-     *
-     * @param SQLSelect $query
-     * @param string $class
      */
     public function updateGetRecordsQuery(SQLSelect &$query, string $class)
     {
@@ -172,9 +169,6 @@ class FluentVersionedCollectorExtension extends Extension
 
     /**
      * Check if Class is Localised (Has Fluent extension and Localised fields)
-     *
-     * @param string $class
-     * @return bool
      */
     protected function isLocalised(string $class): bool
     {
@@ -183,9 +177,6 @@ class FluentVersionedCollectorExtension extends Extension
 
     /**
      * Check if Class has FluentVersionedExtension
-     *
-     * @param string $class
-     * @return bool
      */
     protected function hasExtension(string $class): bool
     {
@@ -194,9 +185,6 @@ class FluentVersionedCollectorExtension extends Extension
 
     /**
      * Check if Class has localized fields
-     *
-     * @param string $class
-     * @return bool
      */
     protected function hasLocalizedFields(string $class): bool
     {
@@ -205,9 +193,6 @@ class FluentVersionedCollectorExtension extends Extension
 
     /**
      * Determine the name of localised version table
-     *
-     * @param string $table
-     * @return string
      */
     protected function getVersionLocalisedTableName(string $table): string
     {

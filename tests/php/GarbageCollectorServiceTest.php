@@ -162,12 +162,11 @@ class GarbageCollectorServiceTest extends SapphireTest
                                  [ $collection ]
                              ]));
 
-        $result = Config::withConfig(function (MutableConfigCollectionInterface $config) use ($collection) {
+        Config::withConfig(function (MutableConfigCollectionInterface $config) {
             // update Service to use mock collector
             $config->set(GarbageCollectorService::class, 'collectors', [
                 'MyTestCollector'
             ]);
-
             // get Collectors for testing
             return $this->service->process();
         });

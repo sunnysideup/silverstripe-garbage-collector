@@ -6,14 +6,8 @@ namespace SilverStripe\GarbageCollector;
 
 interface CollectorInterface
 {
-    /**
-     * @return string
-     */
     public function getName(): string;
 
-    /**
-     * @return array
-     */
     public function getCollections(): array;
 
     /**

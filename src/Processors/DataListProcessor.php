@@ -20,7 +20,6 @@ class DataListProcessor extends AbstractProcessor
     /**
      * Get internal datalist
      *
-     * @return DataList
      * @throws Exception
      */
     protected function getList(): DataList

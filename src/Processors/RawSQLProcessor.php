@@ -21,7 +21,6 @@ class RawSQLProcessor extends AbstractProcessor
     /**
      * Get internal query
      *
-     * @return RawSQL
      * @throws Exception
      */
     protected function getQuery(): RawSQL

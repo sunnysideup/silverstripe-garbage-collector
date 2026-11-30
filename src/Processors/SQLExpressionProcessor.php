@@ -21,7 +21,6 @@ class SQLExpressionProcessor extends AbstractProcessor
     /**
      * Get internal SQL expression
      *
-     * @return SQLConditionalExpression
      * @throws Exception
      */
     protected function getExpression(): SQLConditionalExpression

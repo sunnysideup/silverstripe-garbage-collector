@@ -50,7 +50,6 @@ class ChangeSetCollectorTest extends SapphireTest
     /**
      * @param string $class
      * @param string $now
-     * @param array $expected
      * @throws ValidationException
      * @dataProvider collectionsProvider
      */
@@ -58,7 +57,7 @@ class ChangeSetCollectorTest extends SapphireTest
     {
         $model = $this->objFromFixture(Ship::class, $id);
         $this->createTestVersions($model);
-        $baseClass = $model->baseClass();
+        $model->baseClass();
 
         // Modify date for expiration
         $mockDate = DBDatetime::now();
