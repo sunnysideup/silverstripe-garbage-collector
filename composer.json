@@ -27,9 +27,7 @@
     }
   ],
   "require": {
-    "silverstripe/framework": "^6.0"
-  },
-  "require-dev": {
+    "silverstripe/framework": "^6.3.10"
   },
   "suggest": {
     "symbiote/silverstripe-queuedjobs": "For usage of the GarbageCollectorJob within your application"
