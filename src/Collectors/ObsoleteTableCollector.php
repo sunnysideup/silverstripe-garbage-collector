@@ -59,7 +59,7 @@ class ObsoleteTableCollector extends AbstractCollector
             }
 
             // Add DROP TABLE statement to collection.
-            $collection[] = new RawSQL(sprintf("DROP TABLE '%s'", Convert::raw2sql($table)));
+            $collection[] = new RawSQL(sprintf("DROP TABLE \"%s\"", Convert::raw2sql($table)));
         }
 
         return $collection;
